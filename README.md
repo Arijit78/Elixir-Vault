@@ -1,52 +1,105 @@
-# Elixir Vault 🛡️
+# 🛡️ Elixir Vault
 
-**Elixir Vault** is a high-performance, secure, and privacy-focused download manager for Android. It combines advanced multi-part download technology with a built-in secure browser and AI-driven intelligence to provide a seamless downloading experience.
+[![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://developer.android.com)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.0-purple.svg)](https://kotlinlang.org)
+[![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-blue.svg)](https://developer.android.com/jetpack/compose)
+[![Downloads](https://img.shields.io/github/downloads/Arijit78/Elixir-Vault/total?color=blue)](https://github.com/Arijit78/Elixir-Vault/releases)
+[![Visits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FArijit78%2FElixir-Vault&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Visits&edge_flat=false)](https://github.com/Arijit78/Elixir-Vault)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## ✨ Features
-
-### 🚀 Core Download Engine
-- **Multi-part Downloading**: Accelerate downloads by splitting files into multiple segments.
-- **Dynamic Speed Optimization**: Automatically adjusts connections for maximum throughput.
-- **Smart Pause & Resume**: Reliable resumption of interrupted downloads.
-- **Background Downloads**: Keep downloading even when the app is closed.
-- **Intelligent Direct Link Handling**: Pasting a direct download link (MP4, APK, ZIP, etc.) in the search bar triggers an instant verification screen and immediate download overlay.
-- **Improved Extension Detection**: Intelligent mapping of server MIME types to correct file extensions, fixing issues with script-spoofed files (.php, .bin, etc.).
-
-### 🎥 Media & Torrents
-- **BitTorrent Support**: Full support for `.torrent` files and `magnet:` links powered by `jlibtorrent` 2.0.12.9.
-- **Modern NDK Integration**: Built with 16KB page size support for compatibility with the latest Android devices and Google Play standards.
-- **In-App Media Player**: Play downloaded videos and music directly within the app.
-- **Organized Library**: Automatically categorizes files by type (Movies, Music, Archives, etc.).
-
-### 🌐 Seamless Secure Browser
-- **Per-Tab Incognito Mode**: Open normal and private tabs simultaneously. Toggle privacy status for any tab instantly from the options menu.
-- **Smart Search Bar**: 
-    - **Auto-Clear**: Clears automatically on focus for a fresh entry.
-    - **Clipboard Integration**: Shows a preview of your last copied link as a hint.
-    - **Quick Paste**: Dedicated button to instantly paste text/links from your clipboard.
-    - **Intelligent Restore**: Automatically restores the original URL if browsing is continued without a new search.
-- **Ad-Blocker**: Built-in protection against intrusive ads and trackers.
-- **Privacy Mode**: Integrated VPN support and custom DNS settings for anonymous browsing.
-- **Clean Interface**: Navigation drawer is automatically disabled in browsing mode to maximize focus.
-
-### 🧠 Ultron AI (Now with Voice!)
-- **Groq Integration**: Powered by Llama 3.3 70B for lightning-fast, professional technical assistance.
-- **Voice Commands**: Just tap the mic and say **"Download this video"** or **"Download this link"** to automatically initiate a download from the conversation context.
-- **Technical Specialist**: Help you find content, summarize pages, and manage your vault using natural language.
-
-### 🛡️ Security & Performance
-- **Biometric Lock**: Secure your entire library with fingerprint or face unlock.
-- **Exit Protection**: Confirmation dialogs for both the Browser and the Main Dashboard to prevent accidental closures.
-- **Memory Optimized**: Throttled UI updates, efficient I/O buffering (16KB), and proactive memory management.
-- **App Updater**: Built-in update engine with persistent indicators and easy installation via a redesigned "What's New" section.
-- **Modern UI**: Material You design with True Black AMOLED theme support and glassmorphism elements.
-
-## 🛠️ Tech Stack
-- **Language**: Kotlin 1.9+
-- **UI Framework**: Jetpack Compose
-- **Groq AI**: Llama 3.3 via Retrofit.
-- **Local Storage**: Room Database & DataStore Preferences.
-- **Networking**: OkHttp 4 & `jlibtorrent` (Native C++ Engine).
+**Elixir Vault** is a professional-grade, high-performance Android utility that combines an elite multi-part download manager with a privacy-centric secure browser. Engineered for power users, it brings desktop-class concurrency, military-grade security protocols, and free neural intelligence assistance to your mobile device.
 
 ---
-*Designed and Developed by [Arijit Saha](https://github.com/Arijit78)*
+
+## 🚀 Recent Innovations (v2.2+)
+
+We are constantly evolving. Our latest release introduces groundbreaking features for a more stable and fluid experience:
+
+- **🤖 Smart Assistant "Ultron"**: A free neural engine (Gemini/GPT fallback) integrated to automate tasks, summarize content, and assist with technical queries through natural chat.
+- **📈 Live Analytics**: Real-time, animated speed curves for every download, featuring Min/Max/Avg indicators for deep network insight.
+- **⚡ ETag Rate-Limit Shield**: Drastically reduced API overhead using ETag caching and intelligent fallbacks to bypass GitHub rate limits for changelogs and updates.
+- **🧠 Intelligent File Naming**: AI-powered naming logic that strips junk metadata from web files to suggest clean, organized titles.
+- **📳 Sensory Feedback**: Precise haptic vibration patterns for task completion, errors, and manual pauses.
+- **📂 Modern App Drawer**: Redesigned navigation system for quick access to the Assistant, Settings, and Dashboard.
+
+---
+
+## ✨ Key Features
+
+### 🌐 Elite Browser Engine
+- **Privacy First**: Built-in Ad-blocker, JavaScript control, and **Incognito Mode** with zero-trace caching.
+- **Glassmorphism UI**: Cutting-edge transparent navigation elements with real-time background blur.
+- **Tab Management**: Fluid tab manager with high-performance cross-fade transitions.
+- **Custom DNS & Proxy**: Full support for SOCKS5/HTTP proxies and custom DNS servers to ensure global accessibility.
+
+### ⚡ Turbocharged Download Manager
+- **Multi-Part Acceleration**: Split files into up to **32 concurrent streams** for maximum throughput.
+- **Auto-Resume & Backgrounding**: Robust persistence that continues downloads even after app closure or network loss.
+- **Media Mastery**: Built-in player for video and music with instant-preview while downloading.
+- **Smart Categorization**: Automatic organization of files (APKs, PDFs, Music, Videos) into dedicated vault folders.
+
+### 🔒 Privacy & Security
+- **WireGuard® VPN**: Integrated high-speed VPN tunneling for secure, anonymous downloads.
+- **Biometric Vault**: Secure access via Fingerprint, Face ID, or high-security device credentials.
+- **Integrity Checks**: On-the-fly MD5/SHA verification to ensure file authenticity.
+
+### 🤖 Instant AI Localization
+- **Instant Translation**: Powered by ML Kit, the entire app interface translates into 12+ languages instantly without requiring a restart.
+
+---
+
+## 📂 Project Structure
+
+Elixir Vault follows a strict **Clean Architecture** and **MVVM** pattern for maximum reliability.
+
+```text
+app/src/main/java/com/darkelixir/downloader/
+├── data/               # Data Layer
+│   ├── local/          # Room DB, DataStore Preferences, Repositories
+│   └── model/          # Entity definitions and UI state models
+├── engine/             # Core Logic
+│   └── DownloadEngine/ # Multi-part download & speed management logic
+├── service/            # Background Processing
+│   ├── DownloadService/# Foreground service for persistent downloads
+│   ├── ElixirVpnService/# WireGuard VPN implementation
+│   └── UpdateWorker/   # Periodic background update checks
+├── translate/          # AI Translation engine & resources
+├── ui/                 # Presentation Layer (Jetpack Compose)
+│   ├── assistant/      # Ultron AI Chat Interface
+│   ├── browser/        # Advanced Browser implementation
+│   ├── dashboard/      # Download management & Settings
+│   ├── theme/          # Material 3 Design System & Custom Fonts
+│   └── update/         # Polished App Updater UI
+└── util/               # Cross-cutting concerns (Haptics, Logging, Helpers)
+```
+
+---
+
+## 🛠️ Technical Stack
+
+- **UI**: 100% Jetpack Compose (Material 3)
+- **Concurrency**: Kotlin Coroutines & Flow
+- **Networking**: OkHttp 4 & Retrofit
+- **Persistence**: Room Database & DataStore
+- **Machine Learning**: Google ML Kit & Hercai AI
+- **VPN Engine**: WireGuard Android Tunnel
+
+---
+
+## 🚀 Getting Started
+
+1. **Build Requirements**: Ensure you have Android Studio (Koala+) and JDK 17.
+2. **Setup**: Clone the repository and sync with Gradle 8.0+.
+3. **Usage**: Access the **App Drawer** from the Dashboard to explore the Smart Assistant or tweak advanced engine settings.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details.
+
+---
+
+## 👷 Developer
+**Arijit Saha**  
+*Building professional tools for the modern mobile era.*
